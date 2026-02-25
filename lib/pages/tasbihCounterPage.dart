@@ -1,13 +1,13 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
-import 'package:ramadan_app_ui/pages/widgets/button_widget.dart';
-import 'package:ramadan_app_ui/pages/widgets/toogle_switch_widget.dart';
+
 import 'package:ramadan_app_ui/utils/app_assets.dart';
 import 'package:ramadan_app_ui/utils/app_colors.dart';
 import 'package:ramadan_app_ui/utils/app_string.dart';
 import 'package:ramadan_app_ui/utils/app_styles.dart';
 import 'package:ramadan_app_ui/utils/util_functionality.dart';
+import 'package:ramadan_app_ui/widgets/button_widget.dart';
+import 'package:ramadan_app_ui/widgets/toogle_switch_widget.dart';
 
 class TasbihCounterPage extends StatefulWidget {
   const TasbihCounterPage({super.key});
